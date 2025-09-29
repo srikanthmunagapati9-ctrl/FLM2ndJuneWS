@@ -1,0 +1,7 @@
+package com.adactinhotelapp.tests;
+
+public class ValidateLoginTest {
+	
+	@BeforeMethod()
+
+}

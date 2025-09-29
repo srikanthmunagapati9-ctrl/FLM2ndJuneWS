@@ -1,0 +1,20 @@
+package com.adactinhotelapp.tests;
+
+import org.openqa.selenium.WebDriver;
+import org.testng.annotations.BeforeMethod;
+
+public class ValidateLoginTest {
+	
+	WebDriver driver;
+	@BeforeMethod
+	public void setUp() {
+		
+		
+		
+		
+	}
+	
+	
+	
+
+}

@@ -1,0 +1,18 @@
+package Filehandling;
+
+import java.io.FileInputStream;
+import java.io.IOException;
+
+import org.apache.poi.xssf.usermodel.XSSFSheet;
+import org.apache.poi.xssf.usermodel.XSSFWorkbook;
+
+public class ExcelRead1 {
+
+	public static void main(String[] args) throws IOException {
+
+		FileInputStream fis=new FileInputStream("");
+		XSSFWorkbook wb=new XSSFWorkbook(fis);
+		XSSFSheet ws= wb.getSheet("sheet1");
+	}
+
+}

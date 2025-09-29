@@ -1,0 +1,14 @@
+package com.adactinhotelapp.tests;
+
+public class ValidateLoginTest {
+	
+	@BeforeMetho
+	public void setUp() {
+		
+		
+	}
+	
+	
+	
+
+}

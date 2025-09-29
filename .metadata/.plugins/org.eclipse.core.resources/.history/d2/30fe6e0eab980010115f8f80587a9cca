@@ -1,0 +1,13 @@
+package Filehandling;
+
+import java.io.FileReader;
+
+public class ReadFile {
+
+	public static void main(String[] args) {
+
+		new FileReader("D:\\FLM2ndJuneWS\\examples\\sample.txt")
+
+	}
+
+}

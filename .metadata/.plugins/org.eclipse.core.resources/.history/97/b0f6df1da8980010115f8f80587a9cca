@@ -1,0 +1,13 @@
+package Filehandling;
+
+import java.io.FileWriter;
+
+public class WriteFile {
+
+	public static void main(String[] args) {
+		 
+		new FileWriter("D:\\FLM2ndJuneWS\\examples\\sample.txt")
+
+	}
+
+}

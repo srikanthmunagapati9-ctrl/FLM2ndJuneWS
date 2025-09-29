@@ -1,0 +1,14 @@
+package Filehandling;
+
+import java.io.FileWriter;
+import java.io.IOException;
+
+public class WriteFile {
+
+	public static void main(String[] args) throws IOException {
+		 
+		FileWriter file=new FileWriter("D:\\FLM2ndJuneWS\\examples\\sample.txt");
+		System.out.println(file.write("It is file writing"));
+	}
+
+}

@@ -1,0 +1,12 @@
+package Filehandling;
+
+import java.io.FileInputStream;
+
+public class propertiesDemo {
+
+	public static void main(String[] args) {
+
+		FileInputStream fis=new FileInputStream("");
+	}
+
+}

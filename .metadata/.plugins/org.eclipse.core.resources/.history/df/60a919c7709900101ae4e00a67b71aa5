@@ -1,0 +1,15 @@
+package Filehandling;
+
+import java.io.FileInputStream;
+
+import org.apache.poi.xssf.usermodel.XSSFWorkbook;
+
+public class ExcelRead1 {
+
+	public static void main(String[] args) {
+
+		FileInputStream fis=new FileInputStream("");
+		new XSSFWorkbook(null)
+	}
+
+}

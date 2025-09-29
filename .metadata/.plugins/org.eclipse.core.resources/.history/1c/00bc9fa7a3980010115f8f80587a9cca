@@ -1,0 +1,13 @@
+package Filehandling;
+
+import java.io.File;
+
+public class NewFileCreate {
+
+	public static void main(String[] args) {
+		
+		File file=new File("sample.txt");
+		file.createNewFile();
+	}
+
+}

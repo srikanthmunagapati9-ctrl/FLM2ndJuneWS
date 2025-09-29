@@ -1,0 +1,17 @@
+package Filehandling;
+
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+
+import org.apache.poi.xssf.usermodel.XSSFWorkbook;
+
+public class ExcelWrite {
+
+	public static void main(String[] args) throws FileNotFoundException {
+
+		FileInputStream fis=new FileInputStream("");
+		wb=new XSSFWorkbook(fis);
+
+	}
+
+}

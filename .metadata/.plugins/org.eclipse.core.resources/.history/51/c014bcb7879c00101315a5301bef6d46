@@ -1,0 +1,16 @@
+package com.adactinhotelapp.tests;
+
+import org.testng.annotations.BeforeMethod;
+
+public class ValidateLoginTest {
+	
+	@BeforeMethod
+	public void setUp() {
+		
+		
+	}
+	
+	
+	
+
+}
